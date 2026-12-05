@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Галерея зображень</h1>
+    <p>Лабораторна робота №3. Варіант 2</p>
+
+    <p>Натисніть на зображення, щоб вибрати його.</p>
+
+    <button onclick="moveUp()">Вище</button>
+    <button onclick="moveDown()">Нижче</button>
+
+    <p>
+        Ширина:
+        <input type="number" id="width" min="1">
+
+        Висота:
+        <input type="number" id="height" min="1">
+    </p>
+
+    <p>
+        Товщина рамки:
+        <input type="number" id="border" min="0">
+    </p>
+
+    <p>
+        Альтернативний текст:
+        <input type="text" id="alt">
+    </p>
+
+    <button onclick="changeImage()">Застосувати</button>
+
+    <div id="gallery">
+        <img src="Images/1.jpg" alt="Зображення 1"
+             onclick="selectImage(this)">
+
+        <img src="Images/2.jpg" alt="Зображення 2"
+             onclick="selectImage(this)">
+
+        <img src="Images/3.jpg" alt="Зображення 3"
+             onclick="selectImage(this)">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
